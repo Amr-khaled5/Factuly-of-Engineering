@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Faculty of Engineering - Register</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="home">
+  <header class="logo-wrap">
+    <!-- حط صورة اللوجو بتاعت الكلية هنا -->
+    <img src="شعار الكلية.jpg" alt="Faculty Logo" class="logo">
+  </header>
+
+  <main class="container">
+    <h1 class="center">
+      <span class="underline-fit">Welcome to faculty of engineering !</span>
+    </h1>
+
+    <form id="registerForm" class="card form-card" novalidate>
+      <div class="form-row">
+        <label for="name"><span class="underline-fit">Name</span></label>
+        <input id="name" type="text" placeholder="Enter your name" />
+      </div>
+
+      <div class="form-row">
+        <label for="email"><span class="underline-fit">Email</span></label>
+        <input id="email" type="email" placeholder="example@mail.com" />
+      </div>
+
+      <div id="formError" class="error" aria-live="polite"></div>
+
+      <button type="submit" class="btn btn-primary">Register</button>
+    </form>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

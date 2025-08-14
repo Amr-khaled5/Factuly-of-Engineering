@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مواعيد الامتحانات</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="details">
+  <main class="container narrow">
+    <h1 class="center"><span class="underline-fit">مواعيد الامتحانات</span></h1>
+
+    <section class="detail-block">
+      <h2><span class="underline-fit">منتصف العام الدراسي</span></h2>
+      <p>تعقد امتحانات منتصف العام ( ميد ترم )  في الاسبوع الثامن أو التاسع من بداية الدراسة</p>
+      <hr>
+    </section>
+
+    <section class="detail-block">
+      <h2><span class="underline-fit">العملي والنظري</span></h2>
+      <p>تعقد امتحانات العملي و النظري  في الاسبوع الرابع عشر من بداية الدراسة</p>
+      <hr>
+    </section>
+
+    <section class="detail-block">
+      <h2><span class="underline-fit">آخر العام الدراسي</span></h2>
+      <p>تعقد امتحانات آخر العام الدراسي في الاسبوع الخامس عشر من بداية الدراسة</p>
+      <hr>
+    </section>
+  </main>
+  <script>
+    // نشوف هل الصفحة اتعمل لها Reload
+    if (performance.getEntriesByType("navigation")[0].type === "reload") {
+        window.location.href = "index.html";
+    }
+</script>
+</body>
+<div class="back-btn-container">
+    <button class="back-btn" onclick="history.back()">رجوع</button>
+</div>
+</html>
